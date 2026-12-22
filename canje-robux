@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sensi Tx - Códigos Gratis</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
+  body{background:#0b0b10;color:#fff}
+  /* HEADER */
+  header{background:#12121c;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+  .logo{font-size:22px;font-weight:900;letter-spacing:1px}
+  .logo span{color:#ff2d55}
+  .badge{background:#00c853;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:bold}
+  /* HERO */
+  .hero{padding:28px 18px;text-align:center;background:linear-gradient(180deg,#1a1a2e,#0b0b10)}
+  .hero h1{font-size:28px;line-height:1.2}
+  .hero h1 span{color:#ff2d55}
+  .hero p{color:#b5b5c0;margin-top:10px;font-size:14px;line-height:1.5}
+  /* CARD CODIGO */
+  .card{background:#1a1a26;border:1px solid #2a2a3a;border-radius:18px;padding:22px;margin:18px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+  .card h2{font-size:19px;margin-bottom:8px}
+  .card p{color:#b5b5c0;font-size:13px;line-height:1.5}
+  .code-box{background:#0b0b10;border:2px dashed #555;padding:20px;border-radius:12px;margin:18px 0;font-size:21px;font-weight:900;letter-spacing:1px;min-height:62px;display:flex;align-items:center;justify-content:center;text-align:center}
+  button{width:100%;padding:14px;border:none;border-radius:12px;font-size:16px;font-weight:900;cursor:pointer;margin-top:8px}
+  .btn-revelar{background:#00c853;color:#fff}
+  .btn-copiar{background:#33334a;color:#fff;display:none}
+  .btn-oficial{display:block;background:#ff2d55;color:#fff;text-decoration:none;padding:14px;border-radius:12px;font-size:16px;font-weight:900;margin-top:8px;text-align:center}
+  .aviso{font-size:12px;color:#888;margin-top:12px;text-align:center}
+  /* ANUNCIOS */
+  .section{padding:5px 18px 18px}
+  .section h3{font-size:18px;margin:14px 0 10px}
+  .anuncio{background:#1a1a26;border-left:4px solid #ff2d55;padding:14px;border-radius:12px;margin-bottom:12px}
+  .anuncio b{font-size:14px}
+  .anuncio p{color:#b5b5c0;font-size:13px;margin-top:5px;line-height:1.5}
+  .anuncio .fecha{font-size:11px;color:#777;margin-top:6px}
+  /* TIENDITA */
+  .tienda{background:#1a1a26;border-radius:18px;padding:20px;margin:0 18px 18px;text-align:center;border:1px solid #2a2a3a}
+  .tienda h3{font-size:19px}
+  .tienda p{color:#b5b5c0;font-size:13px;margin:8px 0 14px;line-height:1.5}
+  .btn-tienda{background:#2a2a3a;color:#fff;border:1px solid #444}
+  footer{text-align:center;padding:20px;color:#777;font-size:12px;line-height:1.6;padding-bottom:30px}
+  footer a{color:#fff;text-decoration:none}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">SENSI <span>TX</span></div>
+  <div class="badge">● EN VIVO</div>
+</header>
+
+<div class="hero">
+  <h1>Códigos Gratis<br><span>Para la Comunidad</span></h1>
+  <p>Copia tu código y canjéalo SOLO en la página oficial de Roblox. Nosotros nunca pedimos tu contraseña.</p>
+</div>
+
+<!-- CODIGO -->
+<div class="card">
+  <h2>🎁 Tu Código de Hoy</h2>
+  <p>1. Dale a Revelar Código<br>2. Cópialo<br>3. Dale a Página Oficial de Canje y pégalo ahí.</p>
+  <div class="code-box" id="codigo">•••• - •••• - ••••</div>
+  <button class="btn-revelar" id="btnRevelar" onclick="revelar()">REVELAR CÓDIGO</button>
+  <button class="btn-copiar" id="btnCopiar" onclick="copiar()">📋 COPIAR CÓDIGO</button>
+  <a class="btn-oficial" href="https://www.roblox.com/redeem" target="_blank">PÁGINA OFICIAL DE CANJE ↗</a>
+  <p class="aviso">Si dice SIN STOCK es porque ya se acabaron. Volvemos a subir más pronto.</p>
+</div>
+
+<!-- ANUNCIOS -->
+<div class="section">
+  <h3>📢 Anuncios del Juego</h3>
+
+  <div class="anuncio">
+    <b>🔥 NUEVOS CÓDIGOS CADA SEMANA</b>
+    <p>Estamos subiendo códigos nuevos cada semana. Activa las notificaciones para no quedarte sin el tuyo.</p>
+    <div class="fecha">Hoy • Sensi Tx</div>
+  </div>
+
+  <div class="anuncio">
+    <b>🎮 TORNEO DE LA COMUNIDAD</b>
+    <p>Pronto abrimos torneo con premios para los mejores. Estate atento a los anuncios de aquí.</p>
+    <div class="fecha">Próximamente • Sensi Tx</div>
+  </div>
+
+  <div class="anuncio">
+    <b>⚠️ CANJEA SOLO EN LA PÁGINA OFICIAL</b>
+    <p>Nunca pongas tu contraseña en ninguna página. El canje real solo se hace en roblox.com/redeem</p>
+    <div class="fecha">Importante • Sensi Tx</div>
+  </div>
+</div>
+
+<!-- TIENDITA - TODAVIA NO FUNCIONA -->
+<div class="tienda">
+  <h3>🛒 Tiendita Sensi Tx</h3>
+  <p>Próximamente: skins, pases y más cosas de la comunidad. Por ahora estamos preparándola.</p>
+  <button class="btn-tienda" onclick="proximamente()">ENTRAR A LA TIENDITA</button>
+  <p id="msgTienda" style="display:none;color:#ffcc00;margin-top:10px;font-size:13px;">⏳ La tiendita aún no está disponible. ¡Vuelve pronto!</p>
+</div>
+
+<footer>
+  Sensi Tx © 2026<br>
+  Esta página no es oficial de Roblox. Roblox es marca de Roblox Corporation.<br>
+  <a href="https://www.roblox.com/redeem" target="_blank">Ir a Roblox.com</a>
+</footer>
+
+<script>
+  // 👇 AQUÍ PONES TU CÓDIGO REAL QUE TÚ COMPRASTE. SOLO 1 POR VEZ PARA QUE NO TE LO ROBEN.
+  let misCodigos = [
+    "PON-TU-CODIGO-AQUI"
+  ];
+
+  let indice = 0;
+  let codigoActual = "";
+
+  function revelar(){
+    if(indice >= misCodigos.length){
+      document.getElementById("codigo").innerText = "SIN STOCK - VUELVE LUEGO";
+      return;
+    }
+    codigoActual = misCodigos[indice];
+    document.getElementById("codigo").innerText = codigoActual;
+    document.getElementById("btnRevelar").style.display = "none";
+    document.getElementById("btnCopiar").style.display = "block";
+    indice++;
+  }
+
+  function copiar(){
+    navigator.clipboard.writeText(codigoActual);
+    document.getElementById("btnCopiar").innerText = "✅ ¡COPIADO!";
+  }
+
+  function proximamente(){
+    document.getElementById("msgTienda").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
